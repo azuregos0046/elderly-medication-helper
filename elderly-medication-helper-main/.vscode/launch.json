@@ -1,0 +1,52 @@
+{
+    // 使用 IntelliSense 以得知可用的屬性。
+    // 暫留以檢視現有屬性的描述。
+    // 如需詳細資訊，請瀏覽: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python 偵錯工具: 目前檔案",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "elderly-medication-helper-main",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "elderly-medication-helper-main (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "elderly-medication-helper-main (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "elder_medicine_app",
+            "cwd": "elder_medicine_app",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "elder_medicine_app (profile mode)",
+            "cwd": "elder_medicine_app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "elder_medicine_app (release mode)",
+            "cwd": "elder_medicine_app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
